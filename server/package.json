@@ -10,7 +10,9 @@
   },
   "dependencies": {
     "cors": "^2.8.5",
-    "express": "^5.1.0"
+    "express": "^5.1.0",
+    "multicast-dns": "^7.2.3",
+    "netwatch": "file:.."
   },
   "devDependencies": {
     "@types/express": "^5.0.3",

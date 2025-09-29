@@ -4,8 +4,8 @@ import userEvent from '@testing-library/user-event'
 import App from '../App'
 
 const mockDevices = [
-  { id: 'a', name: 'Device A', ip: '10.0.0.1', mac: 'AA:BB:CC', online: true, cpu: { usage: 15 }, gpu: { usage: null } },
-  { id: 'b', name: 'Device B', ip: '10.0.0.2', mac: null, online: false, cpu: { usage: null }, gpu: { usage: 42 } },
+  { id: 'a', name: 'Device A', ip: '10.0.0.1', mac: 'AA:BB:CC', online: true },
+  { id: 'b', name: 'Device B', ip: '10.0.0.2', mac: null, online: false },
 ]
 
 beforeEach(() => {

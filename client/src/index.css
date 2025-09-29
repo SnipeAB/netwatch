@@ -1,6 +1,6 @@
+@import './App.css';
+
 /* Root reset and dark theme base */
 * { box-sizing: border-box; }
 html, body, #root { height: 100%; }
 body { margin: 0; background: #0b0e14; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji"; }
-
-@import './App.css';

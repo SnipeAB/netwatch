@@ -4,6 +4,4 @@ export interface Device {
   ip: string
   mac: string | null
   online: boolean
-  cpu: { usage: number | null }
-  gpu: { usage: number | null }
 }

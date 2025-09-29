@@ -1,4 +1,4 @@
-import { Device } from '../types'
+import type { Device } from '../types'
 
 interface Props {
   device: Device | null
@@ -27,14 +27,6 @@ export function DeviceDetailPanel({ device, onClose }: Props) {
             <div style={{ display: 'flex', gap: 8 }}>
               <dt style={{ minWidth: 80 }}>Status</dt>
               <dd>{device.online ? 'Online' : 'Offline'}</dd>
-            </div>
-            <div style={{ display: 'flex', gap: 8 }}>
-              <dt style={{ minWidth: 80 }}>CPU</dt>
-              <dd>{device.cpu.usage ?? 'n/a'}%</dd>
-            </div>
-            <div style={{ display: 'flex', gap: 8 }}>
-              <dt style={{ minWidth: 80 }}>GPU</dt>
-              <dd>{device.gpu.usage ?? 'n/a'}%</dd>
             </div>
           </dl>
           <hr style={{ borderColor: 'var(--border)', borderStyle: 'solid', borderWidth: 1, borderBottom: 0, margin: '12px 0' }} />

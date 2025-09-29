@@ -1,4 +1,4 @@
-import { Device } from '../types'
+import type { Device } from '../types'
 
 export function StatusBadge({ online }: { online: Device['online'] }) {
   return (

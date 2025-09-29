@@ -15,4 +15,5 @@ async function fetchJSON<T>(path: string, init?: RequestInit): Promise<T> {
 export const api = {
   getDevices: () => fetchJSON<import('../types').Device[]>('/api/devices'),
   getHealth: () => fetchJSON<{ status: string; time: string }>('/api/health'),
+  scanNow: () => fetchJSON<import('../types').Device[]>('/api/scan', { method: 'POST' }),
 }
