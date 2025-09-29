@@ -1,32 +1,61 @@
-# NetWatch
+# 🌐 NetWatch
 
-A React + Node/Express app to list network devices and show basic info (online status, CPU/GPU usage). Initial version returns sample data; replace with discovery logic later.
+**NetWatch** is a full-stack app (React + Node/Express) for discovering and monitoring devices on your network.  
+Easily check device **status, CPU, and GPU usage** — starting with sample data, ready to be extended with real discovery logic.
 
-## Structure
-- server: Express + TypeScript API (port 4000)
-- client: Vite React TypeScript UI (port 5173)
+---
 
-## Development
+## 📂 Project Structure
+- **server/** → Express + TypeScript API (port **4000**)  
+- **client/** → Vite + React + TypeScript UI (port **5173**)  
 
-- Start both dev servers:
-  - npm run dev
-  - Opens client at http://localhost:5173 (API proxied to http://localhost:4000)
+---
 
-- Start only the API:
-  - npm run dev:server
+## ⚡ Development
 
-- Start only the client:
-  - npm run dev:client
+Start both servers together:
+```bash
+npm run dev
+```
+➡️ Opens the client at [http://localhost:5173](http://localhost:5173)  
+(API proxied to [http://localhost:4000](http://localhost:4000))
 
-## Build
-- Build both:
-  - npm run build
+Or run separately:
+```bash
+npm run dev:server   # API only
+npm run dev:client   # Client only
+```
 
-## API
-- GET /api/health -> { status, time }
-- GET /api/devices -> array of devices (stubbed)
+---
 
-## Next steps
-- Implement network discovery (ARP scan, ping sweep, SNMP where available)
-- Collect CPU/GPU metrics via agent or remote APIs where possible
-- Persist device list and periodic refresh
+## 📦 Build
+Build both client + server:
+```bash
+npm run build
+```
+
+---
+
+## 🔌 API Endpoints
+
+- `GET /api/health` → `{ status, time }`  
+- `GET /api/devices` → `[ { id, name, status, cpu, gpu } ]` *(currently stubbed)*  
+
+---
+
+## 🚀 Roadmap / Next Steps
+
+- 🔍 **Network discovery**: ARP scan, ping sweep, SNMP (where available)  
+- 🖥 **Metrics collection**: CPU/GPU usage via agent or APIs  
+- 💾 **Persistence**: store device list & periodic refresh  
+
+---
+
+## 🛠 Tech Stack
+- **Frontend**: React, Vite, TypeScript  
+- **Backend**: Node.js, Express, TypeScript  
+
+---
+
+> ✨ *NetWatch is in its early stage — contributions, ideas, and feedback are welcome!*
+
